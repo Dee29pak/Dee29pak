@@ -73,4 +73,6 @@ published blog content for Worxsquad through a headless WordPress CMS.
 
 ## Let's Connect
 
-I'm open to Frontend, Full-Stack and Junior Software Engineer roles. The fastest way to reach me is [Email](mailto:dkhatreja29@gmail.com) or [LinkedIn](https://www.linkedin.com/in/deepak-khatreja/).
+I'm open to Frontend, Full-Stack and Junior Software Engineer roles. The fastest way to reach me is :
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/deepak-khatreja/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:dkhatreja29@gmail.com)
